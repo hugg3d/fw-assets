@@ -446,6 +446,7 @@
     // Validação de e-mail
     "Please enter a valid email": "Insere um e-mail válido",
     "Please enter your email": "Insere o teu e-mail",
+    "Thanks for subscribing": "Recebido, vais ter notícias minhas no teu e-mail",
 
     // Social / vídeo
     "SENT YOU A MESSAGE": "ENVIOU-TE UMA MENSAGEM",
@@ -711,7 +712,13 @@
     // Separador entre "Desbloqueia por X" e "Subscreve para aceder".
     // Nao pode ir para o TRANSLATIONS: "or" e demasiado comum e
     // dispararia dentro de qualquer frase EN que ainda sobrasse.
-    '.post__section--column > span': ' ou '
+    '.post__section--column > span': ' ou ',
+    // Countdown: o .countdown__inner tem translate="no" e o fillNode
+    // salta tudo o que esteja la dentro; o localizeBySelector nao.
+    '.countdown__time--days .countdown__unit': 'dias',
+    '.countdown__time--hours .countdown__unit': 'horas',
+    '.countdown__time--minutes .countdown__unit': 'minutos',
+    '.countdown__time--seconds .countdown__unit': 'segundos'
   };
 
   // Zonas de alta-rotacao a ignorar (mutam frequentemente sem texto
