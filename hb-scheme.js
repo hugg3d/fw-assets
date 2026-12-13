@@ -93,6 +93,12 @@
       var frame = nav.querySelector('turbo-frame');
       if (frame) nav.insertBefore(btn, frame); else nav.appendChild(btn);
     });
+    // Coming soon (/password): ao lado dos botoes de palavra-passe e Conta.
+    // Estilo no painel CSS da coming soon (mesma regra dos botoes do canto).
+    document.querySelectorAll('.password__footer .modal__container').forEach(function (box) {
+      if (box.querySelector('.hb-scheme-toggle')) return;
+      box.appendChild(build(18));
+    });
   }
 
   function repaint() {
